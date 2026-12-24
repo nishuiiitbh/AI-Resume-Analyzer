@@ -1,3 +1,13 @@
+# Custom additions for this project
+backend/node_modules/
+backend/.env
+backend/.env.local
+backend/.env.*.local
+frontend/node_modules/
+frontend/.env
+frontend/.env.local
+frontend/build/
+frontend/dist/
 # Logs
 logs
 *.log
